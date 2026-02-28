@@ -7,7 +7,7 @@ package base.c1_1;
  */
 public class CalcLogarithm2 {
     public static void main(String[] args) {
-        System.out.println(factorialRecursion(2));
+        System.out.println(factorialRecursion(5));
     }
 
     /**
